@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Galeri inspirasi gaya visual dan prompt AI dari JuraganKonten. Temukan gaya, salin prompt, dan mulai berkarya.">
+<title>JuraganKonten — Satu Ide, Banyak Gaya</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#18263b;--text:#edf4ff;--muted:#9aabc2;--lime:#c7f36b;--cyan:#75e0dc;--line:#26364e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#20314b 0,transparent 36%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{padding:24px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff12}.brand{font-weight:900;letter-spacing:-1px;font-size:22px}.brand span{color:var(--lime)}.badge{font-size:12px;color:var(--lime);border:1px solid #c7f36b55;border-radius:30px;padding:8px 12px}
+.hero{padding:74px 0 36px;text-align:center}.eyebrow{color:var(--lime);font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(38px,7vw,72px);line-height:1.02;letter-spacing:-3px;margin:18px auto;max-width:850px}.hero h1 em{font-style:normal;color:var(--lime)}.hero p{color:var(--muted);max-width:680px;margin:0 auto;line-height:1.8;font-size:16px}.quote{margin:28px auto 0;max-width:640px;padding:17px 22px;background:#ffffff09;border:1px solid var(--line);border-radius:14px;font-size:18px;font-weight:700}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:800;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}.btn.primary{background:var(--lime);color:#14200b;border-color:var(--lime)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:44px 0}.step{background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:13px}.step b{color:var(--lime);font-size:12px;letter-spacing:1px}.step p{color:var(--muted);font-size:13px;margin:8px 0 0;line-height:1.6}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:48px 0 18px}.section-head h2{font-size:28px;letter-spacing:-1px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:6px 0 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:30px;padding:9px 15px;cursor:pointer}.filter.active{background:var(--lime);color:#17220c;border-color:var(--lime);font-weight:800}input{min-width:220px;flex:1;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:30px;padding:11px 16px;outline:none}input:focus{border-color:var(--lime)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:16px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#c7f36b88}.visual{height:170px;display:flex;align-items:center;justify-content:center;font-size:62px;position:relative;overflow:hidden}.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#ffffff20,transparent 55%,#00000030)}.visual span{z-index:1;filter:drop-shadow(0 8px 15px #0005)}.v1{background:linear-gradient(135deg,#f7b267,#f79d65,#843b62)}.v2{background:linear-gradient(135deg,#172554,#4c1d95,#c026d3)}.v3{background:linear-gradient(135deg,#b7e4c7,#40916c,#1b4332)}.v4{background:linear-gradient(135deg,#fef3c7,#f59e0b,#92400e)}.v5{background:linear-gradient(135deg,#0f172a,#334155,#64748b)}.v6{background:linear-gradient(135deg,#fbcfe8,#c084fc,#7c3aed)}.v7{background:linear-gradient(135deg,#bae6fd,#0284c7,#164e63)}.v8{background:linear-gradient(135deg,#fda4af,#e11d48,#881337)}.v9{background:linear-gradient(135deg,#d9f99d,#65a30d,#365314)}
+.cardbody{padding:16px}.meta{display:flex;justify-content:space-between;align-items:center;color:var(--lime);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.card h3{margin:9px 0 6px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.6;min-height:42px}.copy{width:100%;margin-top:15px;padding:11px;border:0;border-radius:9px;background:#263750;color:#edf4ff;font-weight:800;cursor:pointer}.copy:hover{background:var(--lime);color:#14200b}.empty{display:none;text-align:center;color:var(--muted);padding:50px 0}
+.callout{margin:56px 0;background:linear-gradient(120deg,#1d3148,#17263b);border:1px solid #354b64;border-radius:18px;padding:30px;text-align:center}.callout h2{margin:0 0 10px;font-size:26px}.callout p{color:var(--muted);max-width:620px;margin:0 auto 18px;line-height:1.7}.callout .btn{background:var(--lime);color:#17220c;border-color:var(--lime)}
+footer{border-top:1px solid #ffffff14;padding:24px 0 34px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.hero{padding-top:52px}.hero h1{letter-spacing:-2px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.visual{height:190px}.section-head{display:block}.hero p{font-size:14px}.quote{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">JURAGAN<span>KONTEN.</span></div><div class="badge">GALERI INSPIRASI AI · GRATIS</div></header>
+<main>
+<section class="hero">
+<div class="eyebrow">Eksplorasi gaya kreatif dengan AI</div>
+<h1>Satu ide,<br><em>banyak gaya.</em></h1>
+<p>Temukan inspirasi visual untuk kontenmu. Pilih gaya yang paling cocok, salin prompt-nya, lalu kembangkan menjadi gambar atau video menggunakan AI favoritmu.</p>
+<div class="quote">“Mulai saja dulu. Sempurna bisa menyusul.”</div>
+<div class="actions"><a class="btn primary" href="#galeri">Jelajahi Galeri ↓</a><a class="btn" href="https://wa.me/6282129111160?text=Halo%20JuraganKonten%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">Hubungi JuraganKonten ↗</a></div>
+</section>
+<section class="steps">
+<div class="step"><b>01 · PILIH</b><p>Jelajahi contoh gaya visual dan temukan yang sesuai dengan ide kontenmu.</p></div>
+<div class="step"><b>02 · SALIN</b><p>Tekan tombol “Salin prompt”. Prompt siap ditempel ke AI pilihanmu.</p></div>
+<div class="step"><b>03 · KREASIKAN</b><p>Sesuaikan objek, suasana, rasio, dan detail agar hasilnya sesuai kebutuhan.</p></div>
+</section>
+<section id="galeri">
+<div class="section-head"><div><div class="eyebrow">Koleksi pilihan</div><h2>Galeri Gaya JuraganKonten</h2><p>Pilih gaya, salin prompt, dan mulai eksperimen.</p></div></div>
+<div class="controls"><div class="filters"><button class="filter active" data-filter="Semua">Semua</button><button class="filter" data-filter="Gambar">Gambar</button><button class="filter" data-filter="Video">Video</button></div><input id="search" type="search" placeholder="Cari nama gaya..."></div>
+<div class="grid" id="grid"></div><div class="empty" id="empty">Gaya belum ditemukan. Coba kata kunci lain.</div>
+</section>
+<section class="callout"><h2>Konten makin kreatif, proses makin mudah.</h2><p>Butuh ide, panduan, atau ingin berdiskusi seputar pembuatan konten dengan bantuan AI? Hubungi JuraganKonten melalui WhatsApp.</p><a class="btn" href="https://wa.me/6282129111160?text=Halo%20JuraganKonten%2C%20saya%20ingin%20konsultasi%20konten%20AI." target="_blank" rel="noopener">Chat WhatsApp JuraganKonten</a></section>
+</main>
+<footer><span>© <span id="year"></span> JuraganKonten. Dibuat untuk para kreator.</span><span>Eksplorasi · Kreasi · Publikasi</span></footer>
+</div>
+<script>
+const examples=[
+["Clay 3D","Gambar","🧸","v1","Ilustrasi tiga dimensi bergaya clay yang hangat dan playful.","Buat ilustrasi 3D bergaya clay art tentang [OBJEK/TEMA]. Bentuk membulat seperti plastisin, tekstur sidik jari halus, warna cerah harmonis, pencahayaan studio lembut, detail rapi, komposisi menarik, kualitas tinggi."],
+["Miniature World","Gambar","🏡","v3","Dunia miniatur dengan detail mungil yang memikat.","Buat adegan miniature world tentang [TEMA], objek tampak seperti miniatur buatan tangan, skala mungil, detail lingkungan kaya, depth of field makro, pencahayaan sinematik, komposisi diorama."],
+["Cinematic Realism","Video","🎬","v5","Nuansa film sinematik dengan pencahayaan dramatis.","Buat video sinematik tentang [ADEGAN]. Gerakan kamera halus, pencahayaan dramatis natural, komposisi filmis, detail realistis, atmosfer emosional, warna cinematic, tanpa teks dan watermark. Hasil akhir wajib bersih tanpa watermark, username, handle media sosial, logo, tanda tangan, atau atribusi kreator; jangan menampilkan teks overlay apa pun."],
+["Anime Jepang","Gambar","🌸","v6","Visual anime dengan ekspresi dan warna yang hidup.","Ilustrasi anime Jepang tentang [KARAKTER/TEMA], ekspresi kuat, garis bersih, latar detail, warna ekspresif, pencahayaan lembut, komposisi dinamis, kualitas ilustrasi premium."],
+["Watercolor","Gambar","🎨","v4","Sapuan cat air lembut dengan nuansa artistik.","Lukisan cat air tentang [TEMA], sapuan kuas transparan, tekstur kertas terlihat, perpaduan warna lembut, tepi pigmen organik, suasana puitis dan artistik."],
+["Stop Motion","Video","🪡","v8","Gerakan frame-by-frame yang terasa handmade.","Buat video stop-motion tentang [ADEGAN] dengan objek handmade, gerakan frame-by-frame yang halus, sedikit ketidaksempurnaan artistik, pencahayaan konsisten, kamera stabil, durasi [DURASI] detik. Hasil akhir wajib bersih tanpa watermark, username, handle media sosial, logo, tanda tangan, atau atribusi kreator; jangan menampilkan teks overlay apa pun."],
+["Paper Cut","Gambar","✂️","v7","Lapisan kertas berpotongan dengan bayangan nyata.","Ilustrasi paper cut art tentang [TEMA], beberapa lapisan kertas berwarna ditumpuk, tepi potongan presisi, bayangan antar lapisan, komposisi dimensional, pencahayaan lembut."],
+["Retro 90s","Gambar","📼","v2","Estetika retro dengan warna dan tekstur nostalgia.","Visual bergaya retro tahun 1990-an tentang [TEMA], palet warna vintage, tekstur grain analog, elemen grafis era 90-an, pencahayaan khas film, komposisi nostalgik."],
+["Isometric 3D","Gambar","🏙️","v7","Sudut isometrik dengan tata ruang yang rapi.","Buat ilustrasi 3D isometrik tentang [TEMA], sudut kamera  isometric 45 derajat, objek tertata, bentuk geometris bersih, bayangan lembut, detail tajam, warna harmonis."],
+["Cyberpunk","Video","🌃","v2","Kota futuristik dengan neon dan atmosfer malam.","Buat video bertema cyberpunk di [LOKASI], hujan tipis, pantulan lampu neon, atmosfer futuristik, kamera bergerak perlahan, detail kota padat, kontras sinematik, tanpa teks. Hasil akhir wajib bersih tanpa watermark, username, handle media sosial, logo, tanda tangan, atau atribusi kreator; jangan menampilkan teks overlay apa pun."],
+["Low Poly","Gambar","💎","v9","Objek geometris sederhana dengan karakter kuat.","Buat ilustrasi low-poly tentang [OBJEK], tersusun dari bidang poligon geometris, bentuk sederhana namun jelas, pencahayaan dan bayangan tegas, palet warna terbatas, latar bersih."],
+["Documentary","Video","📹","v5","Gaya dokumenter yang natural dan autentik.","Buat video bergaya dokumenter tentang [AKTIVITAS], momen terasa spontan dan autentik, kamera observasional, cahaya natural, gerakan realistis, warna natural, tanpa dramatisasi berlebihan. Hasil akhir wajib bersih tanpa watermark, username, handle media sosial, logo, tanda tangan, atau atribusi kreator; jangan menampilkan teks overlay apa pun."],
+["Pixel Art","Gambar","👾","v2","Seni piksel retro yang nostalgik.","Buat pixel art tentang [TEMA], pixel kotak yang konsisten, palet warna terbatas, detail terbaca, nuansa game retro 16-bit, komposisi rapi."],
+["Luxury Product","Gambar","⌚","v4","Foto produk premium dengan pencahayaan elegan.","Foto produk premium [NAMA PRODUK], latar minimalis elegan, pencahayaan studio terarah, refleksi terkontrol, detail material tajam, komposisi iklan komersial mewah."],
+["Fantasy 3D","Video","🐉","v6","Dunia fantasi dengan atmosfer epik.","Buat video fantasi tentang [ADEGAN], lingkungan magis, partikel cahaya halus, skala epik, gerakan kamera perlahan, detail 3D kaya, pencahayaan volumetrik. Hasil akhir wajib bersih tanpa watermark, username, handle media sosial, logo, tanda tangan, atau atribusi kreator; jangan menampilkan teks overlay apa pun."],
+["Editorial Fashion","Gambar","🕶️","v8","Tampilan editorial modern dan berkelas.","Foto editorial fashion bertema [KONSEP], pose percaya diri, styling modern, latar artistik, pencahayaan fashion studio, komposisi majalah, detail tekstur pakaian."],
+["Nature Macro","Video","🦋","v3","Keindahan alam dari jarak sangat dekat.","Buat video macro alam tentang [SUBJEK], detail tekstur sangat jelas, depth of field dangkal, gerakan alami perlahan, cahaya lembut, suasana tenang dan imersif. Hasil akhir wajib bersih tanpa watermark, username, handle media sosial, logo, tanda tangan, atau atribusi kreator; jangan menampilkan teks overlay apa pun."],
+["Comic Pop Art","Gambar","💥","v1","Komik pop art dengan warna berani.","Ilustrasi pop art komik tentang [TEMA], outline tebal, warna primer berani, pola halftone, ekspresi dinamis, komposisi seperti panel komik, tanpa tulisan."]
+];
+const grid=document.getElementById('grid'),search=document.getElementById('search'),empty=document.getElementById('empty');
+let active='Semua';
+function render(){const q=search.value.toLowerCase();const list=examples.filter(x=>(active==='Semua'||x[1]===active)&&(x[0]+' '+x[4]).toLowerCase().includes(q));grid.innerHTML=list.map((x)=>{const idx=examples.indexOf(x);return `<article class="card"><div class="visual ${x[3]}"><span>${x[2]}</span></div><div class="cardbody"><div class="meta"><span>${x[1]}</span><span>GAYA ${String(idx+1).padStart(2,'0')}</span></div><h3>${x[0]}</h3><p>${x[4]}</p><button class="copy" data-index="${idx}">Salin prompt ↗</button></div></article>`}).join('');empty.style.display=list.length?'none':'block';}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;render()}));
+search.addEventListener('input',render);
+grid.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const x=examples[Number(b.dataset.index)];const prompt=`Gaya: ${x[0]}\\n\\n${x[5]}`;try{await navigator.clipboard.writeText(prompt);b.textContent='✓ Prompt tersalin!'}catch(err){const t=document.createElement('textarea');t.value=prompt;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();b.textContent='✓ Prompt tersalin!'}setTimeout(()=>b.textContent='Salin prompt ↗',1800)});
+document.getElementById('year').textContent=new Date().getFullYear();render();
+</script>
+</body></html>
